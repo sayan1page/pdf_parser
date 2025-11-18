@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instrument Parameter Display</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            padding: 40px;
+        }
+
+        h1 {
+            color: #333;
+            text-align: center;
+            margin-bottom: 40px;
+            font-size: 32px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        /* Selection Section */
+        .selection-section {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        .selection-section label {
+            font-weight: 600;
+            color: #333;
+            margin-right: 15px;
+            font-size: 18px;
+            display: inline-block;
+            margin-bottom: 10px;
+        }
+
+        .instrument-select {
+            padding: 12px 20px;
+            font-size: 16px;
+            border: 2px solid #667eea;
+            border-radius: 8px;
+            min-width: 300px;
+            cursor: pointer;
+            transition: all 0.3s;
+            background: white;
+        }
+
+        .instrument-select:hover {
+            border-color: #764ba2;
+            box-shadow: 0 4px 8px rgba(102, 126, 234, 0.2);
+        }
+
+        .instrument-select:focus {
+            outline: none;
+            border-color: #764ba2;
+            box-shadow: 0 0 10px rgba(118, 75, 162, 0.3);
+        }
+
+        /* Results Section */
+        .results-section {
+            margin-top: 30px;
+            animation: fadeIn 0.5s ease-in;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .results-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 25px;
+            padding-bottom: 15px;
+            border-bottom: 3px solid #667eea;
+        }
+
+        .results-header h3 {
+            color: #667eea;
+            font-size: 24px;
+        }
+
+        .record-count {
+            background: #667eea;
+            color: white;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        /* Record Card */
+        .record-card {
+            background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+            border: 2px solid #e0e0e0;
+            border-radius: 12px;
+            padding: 25px;
+            margin-bottom: 25px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            transition: all 0.3s;
+        }
+
+        .record-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 15px rgba(102, 126, 234, 0.2);
+            border-color: #667eea;
+        }
+
+        .record-card h4 {
+            color: #333;
+            margin-bottom: 20px;
+            font-size: 20px;
+            padding: 10px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        /* Parameters Grid */
+        .parameters-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .parameter-item {
+            display: flex;
+            flex-direction: column;
+            padding: 18px;
+            background: white;
+            border-radius: 8px;
+            border-left: 4px solid #667eea;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            transition: all 0.3s;
+        }
+
+        .parameter-item:hover {
+            transform: translateX(5px);
+            box-shadow: 0 4px 8px rgba(102, 126, 234, 0.2);
+        }
+
+        .parameter-label {
+            font-weight: 600;
+            color: #667eea;
+            margin-bottom: 8px;
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .parameter-value {
+            color: #333;
+            font-weight: 600;
+            font-size: 20px;
+        }
+
+        /* No Selection Message */
+        .no-selection {
+            text-align: center;
+            padding: 60px 20px;
+            color: #999;
+            font-size: 20px;
+            background: #f9f9f9;
+            border-radius: 10px;
+            border: 2px dashed #ddd;
+        }
+
+        .no-selection i {
+            font-size: 48px;
+            display: block;
+            margin-bottom: 20px;
+            color: #667eea;
+        }
+
+        /* Loading Animation */
+        .hidden {
+            display: none;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .container {
+                padding: 20px;
+            }
+
+            h1 {
+                font-size: 24px;
+            }
+
+            .parameters-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .instrument-select {
+                width: 100%;
+            }
+
+            .results-header {
+                flex-direction: column;
+                gap: 15px;
+                text-align: center;
+            }
+        }
+
+        /* Icon styles */
+        .icon {
+            margin-right: 8px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎯 Region Parameter Display System</h1>
+
+        <!-- Instrument Selection Dropdown -->
+        <div class="selection-section">
+            <label for="instrumentSelect">
+                <span class="icon">📊</span>
+                Select Region:
+            </label>
+            <select
+                id="instrumentSelect"
+                class="instrument-select"
+                onchange="onInstrumentSelect(this.value)">
+                <option value="">-- Select a region --</option>
+            </select>
+        </div>
+
+        <!-- Display Parameters -->
+        <div id="resultsSection" class="results-section hidden">
+            <div class="results-header">
+                <h3 id="selectedName"></h3>
+                <span class="record-count" id="recordCount"></span>
+            </div>
+            <div id="recordsContainer"></div>
+        </div>
+
+        <!-- No selection message -->
+        <div id="noSelection" class="no-selection">
+            <i>📋</i>
+            <p>Please select a region from the dropdown above to view its detailed parameters and records.</p>
+        </div>
+    </div>
+
+    <script>
+        // Instrument Data
+        const instrumentsData = [
+            {
+                name: "山西省",
+                institutions: 156,
+                employees: 1198,
+                paid_in_capital: 102.63,
+                loan_balance: 88.12
+            },
+            {
+                name: "内蒙古自治区",
+                institutions: 78,
+                employees: 612,
+                paid_in_capital: 83.56,
+                loan_balance: 77.15
+            },
+            {
+                name: "辽宁省",
+                institutions: 277,
+                employees: 1831,
+                paid_in_capital: 209.02,
+                loan_balance: 200.04
+            },
+            {
+                name: "吉林省",
+                institutions: 124,
+                employees: 882,
+                paid_in_capital: 64.88,
+                loan_balance: 53.59
+            },
+            {
+                name: "黑龙江省",
+                institutions: 175,
+                employees: 1018,
+                paid_in_capital: 207.14,
+                loan_balance: 173.65
+            },
+            {
+                name: "上海市",
+                institutions: 102,
+                employees: 895,
+                paid_in_capital: 166.7,
+                loan_balance: 182.48
+            }
+        ];
+
+        // Get parameter keys (excluding 'name')
+        const parameterKeys = Object.keys(instrumentsData[0]).filter(key => key !== 'name');
+
+        // Format parameter name for display
+        function formatParameterName(key) {
+            return key.split('_')
+                .map(word => word.charAt(0).toUpperCase() + word.slice(1))
+                .join(' ');
+        }
+
+        // Get icon for parameter
+        function getParameterIcon(key) {
+            const icons = {
+                'institutions': '🏢',
+                'employees': '👥',
+                'paid_in_capital': '💰',
+                'loan_balance': '💳'
+            };
+            return icons[key] || '📌';
+        }
+
+        // Initialize dropdown
+        function initializeDropdown() {
+            const select = document.getElementById('instrumentSelect');
+            const uniqueNames = [...new Set(instrumentsData.map(item => item.name))];
+
+            uniqueNames.forEach(name => {
+                const option = document.createElement('option');
+                option.value = name;
+                option.textContent = name;
+                select.appendChild(option);
+            });
+        }
+
+        // Handle instrument selection
+        function onInstrumentSelect(instrumentName) {
+            const resultsSection = document.getElementById('resultsSection');
+            const noSelection = document.getElementById('noSelection');
+            const recordsContainer = document.getElementById('recordsContainer');
+            const selectedNameElement = document.getElementById('selectedName');
+            const recordCountElement = document.getElementById('recordCount');
+
+            if (!instrumentName) {
+                resultsSection.classList.add('hidden');
+                noSelection.classList.remove('hidden');
+                return;
+            }
+
+            // Filter records for selected instrument
+            const selectedRecords = instrumentsData.filter(item => item.name === instrumentName);
+
+            // Update header
+            selectedNameElement.textContent = `Details for: ${instrumentName}`;
+            recordCountElement.textContent = `Total Records: ${selectedRecords.length}`;
+
+            // Clear previous records
+            recordsContainer.innerHTML = '';
+
+            // Create record cards
+            selectedRecords.forEach((record, index) => {
+                const recordCard = document.createElement('div');
+                recordCard.className = 'record-card';
+
+                const recordTitle = document.createElement('h4');
+                recordTitle.textContent = `📄 Record #${index + 1}`;
+                recordCard.appendChild(recordTitle);
+
+                const parametersGrid = document.createElement('div');
+                parametersGrid.className = 'parameters-grid';
+
+                parameterKeys.forEach(key => {
+                    const paramItem = document.createElement('div');
+                    paramItem.className = 'parameter-item';
+
+                    const label = document.createElement('div');
+                    label.className = 'parameter-label';
+                    label.textContent = `${getParameterIcon(key)} ${formatParameterName(key)}`;
+
+                    const value = document.createElement('div');
+                    value.className = 'parameter-value';
+                    value.textContent = record[key].toLocaleString();
+
+                    paramItem.appendChild(label);
+                    paramItem.appendChild(value);
+                    parametersGrid.appendChild(paramItem);
+                });
+
+                recordCard.appendChild(parametersGrid);
+                recordsContainer.appendChild(recordCard);
+            });
+
+            // Show results section
+            noSelection.classList.add('hidden');
+            resultsSection.classList.remove('hidden');
+        }
+
+        // Initialize on page load
+        document.addEventListener('DOMContentLoaded', function() {
+            initializeDropdown();
+        });
+    </script>
+</body>
+</html>

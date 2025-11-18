@@ -1,0 +1,217 @@
+{
+  "doc_type": "unknown",
+  "source_url": "https://storage.googleapis.com/bilby-scraper-pdfs-prod/China%2Fbank%2FPeopleBankOfChina2%2Fhttp%253A%252F%252Fwww.pbc.gov.cn%252Fdiaochatongjisi%252F116219%252F116227%252F5791327%252F2025072514434090190.pdf",
+  "extraction_timestamp": "2025-10-11T03:06:53.119176",
+  "metadata": {
+    "exchange": null,
+    "language": "zh-CN",
+    "report_date": null,
+    "extraction_method": "generic"
+  },
+  "content": {
+    "text_length": 2605,
+    "table_count": 2,
+    "has_text": true,
+    "has_tables": true,
+    "ai_extracted_data": {
+      "survey": {
+        "year": 2025,
+        "quarter": "Q2",
+        "cities_surveyed": 50,
+        "households_surveyed": 20000,
+        "income": {
+          "sentiment_index": 45.0,
+          "change_from_last_quarter": -1.2,
+          "responses": {
+            "increase": 10.2,
+            "no_change": 69.7,
+            "decrease": 20.1
+          },
+          "confidence_index": 45.0,
+          "confidence_change_from_last_quarter": -0.6
+        },
+        "employment": {
+          "sentiment_index": 28.5,
+          "change_from_last_quarter": -1.8,
+          "responses": {
+            "good": 6.4,
+            "average": 39.9,
+            "poor": 53.7
+          },
+          "expectation_index": 41.7,
+          "expectation_change_from_last_quarter": -1.2
+        },
+        "price_expectation": {
+          "index": 56.4,
+          "change_from_last_quarter": -0.7,
+          "responses": {
+            "increase": 20.3,
+            "no_change": 60.1,
+            "decrease": 9.0,
+            "uncertain": 10.6
+          }
+        },
+        "housing_price_expectation": {
+          "responses": {
+            "increase": 8.9,
+            "no_change": 56.8,
+            "decrease": 21.7,
+            "uncertain": 12.7
+          }
+        },
+        "consumption_saving_investment": {
+          "consumption": {
+            "percentage": 23.3,
+            "change_from_last_quarter": -0.5
+          },
+          "saving": {
+            "percentage": 63.8,
+            "change_from_last_quarter": 1.5
+          },
+          "investment": {
+            "percentage": 12.9,
+            "change_from_last_quarter": -1.1
+          },
+          "preferred_investment_methods": {
+            "bank_wealth_management": 34.8,
+            "fund_trust_products": 24.7,
+            "stocks": 16.3,
+            "bonds": 15.3,
+            "non_consumption_insurance": 9.8
+          },
+          "future_expenditure_increase": {
+            "tourism": 32.1,
+            "education": 31.9,
+            "healthcare": 29.3,
+            "social_culture_entertainment": 24.0,
+            "large_goods": 21.1
+          }
+        }
+      },
+      "historical_indices": [
+        {
+          "quarter": "2022.Q2",
+          "price_expectation_index": 60.4,
+          "income_sentiment_index": 44.5,
+          "income_confidence_index": 45.7,
+          "employment_sentiment_index": 35.6,
+          "employment_expectation_index": 44.5
+        },
+        {
+          "quarter": "2022.Q3",
+          "price_expectation_index": 61.0,
+          "income_sentiment_index": 47.0,
+          "income_confidence_index": 46.5,
+          "employment_sentiment_index": 35.4,
+          "employment_expectation_index": 45.3
+        },
+        {
+          "quarter": "2022.Q4",
+          "price_expectation_index": 62.8,
+          "income_sentiment_index": 43.8,
+          "income_confidence_index": 44.4,
+          "employment_sentiment_index": 33.1,
+          "employment_expectation_index": 43.0
+        },
+        {
+          "quarter": "2023.Q1",
+          "price_expectation_index": 58.6,
+          "income_sentiment_index": 50.7,
+          "income_confidence_index": 49.9,
+          "employment_sentiment_index": 39.9,
+          "employment_expectation_index": 52.3
+        },
+        {
+          "quarter": "2023.Q2",
+          "price_expectation_index": 57.7,
+          "income_sentiment_index": 49.7,
+          "income_confidence_index": 48.5,
+          "employment_sentiment_index": 37.6,
+          "employment_expectation_index": 48.7
+        },
+        {
+          "quarter": "2023.Q3",
+          "price_expectation_index": 59.1,
+          "income_sentiment_index": 47.4,
+          "income_confidence_index": 47.4,
+          "employment_sentiment_index": 35.3,
+          "employment_expectation_index": 46.1
+        },
+        {
+          "quarter": "2023.Q4",
+          "price_expectation_index": 59.2,
+          "income_sentiment_index": 47.1,
+          "income_confidence_index": 47.0,
+          "employment_sentiment_index": 34.1,
+          "employment_expectation_index": 45.1
+        },
+        {
+          "quarter": "2024.Q1",
+          "price_expectation_index": 56.1,
+          "income_sentiment_index": 48.0,
+          "income_confidence_index": 47.0,
+          "employment_sentiment_index": 35.1,
+          "employment_expectation_index": 45.2
+        },
+        {
+          "quarter": "2024.Q2",
+          "price_expectation_index": 58.1,
+          "income_sentiment_index": 46.6,
+          "income_confidence_index": 45.6,
+          "employment_sentiment_index": 33.8,
+          "employment_expectation_index": 43.4
+        },
+        {
+          "quarter": "2024.Q3",
+          "price_expectation_index": 60.9,
+          "income_sentiment_index": 45.7,
+          "income_confidence_index": 45.2,
+          "employment_sentiment_index": 30.2,
+          "employment_expectation_index": 41.3
+        },
+        {
+          "quarter": "2024.Q4",
+          "price_expectation_index": 59.8,
+          "income_sentiment_index": 46.0,
+          "income_confidence_index": 45.1,
+          "employment_sentiment_index": 30.0,
+          "employment_expectation_index": 41.5
+        },
+        {
+          "quarter": "2025.Q1",
+          "price_expectation_index": 57.1,
+          "income_sentiment_index": 46.3,
+          "income_confidence_index": 45.6,
+          "employment_sentiment_index": 30.3,
+          "employment_expectation_index": 43.0
+        },
+        {
+          "quarter": "2025.Q2",
+          "price_expectation_index": 56.4,
+          "income_sentiment_index": 45.0,
+          "income_confidence_index": 45.0,
+          "employment_sentiment_index": 28.5,
+          "employment_expectation_index": 41.7
+        }
+      ]
+    },
+    "tables": [
+      {
+        "rows": 2,
+        "cols": 2
+      },
+      {
+        "rows": 2,
+        "cols": 4
+      }
+    ]
+  },
+  "data_quality": {
+    "completeness_score": 0.28,
+    "validation_warnings": [
+      "Document type could not be determined"
+    ],
+    "extraction_confidence": 0.7
+  },
+  "raw_text": "调查与分析\n调查统计司\n2025 年第二季度城镇储户问卷调查报告\n2025 年第二季度，中国人民银行在全国 50 个城市进行了 2 万户城镇储户问卷调查，\n结果显示：\n图1：收入感受与收入信心指数\n一、收入感受指数\n本季收入感受指数为45.0%，比上季下降\n1.2百分点。其中，10.2%的居民认为收入“增\n加”，69.7%的居民认为收入“基本不变”，\n20.1%的居民认为收入“减少”。收入信心指\n数为45.0%，比上季下降0.6个百分点。\n数据来源：中国人民银行调查统计司\n二、就业感受指数\n图2：就业感受与就业预期指数\n本季就业感受指数为 28.5%，比上季下\n降1.8个百分点。其中，6.4%的居民认为“形\n势较好，就业容易”，39.9%的居民认为“一\n般”，53.7%的居民认为“形势严峻，就业难”\n或“看不准”。就业预期指数为41.7%，比上\n季下降1.2个百分点。\n数据来源：中国人民银行调查统计司\nWWW.PBC.GOV.CN 1\n\n三、物价和房价预期\n对下季度，物价预期指数为 56.4%，比\n图3：物价预期指数\n上季下降0.7个百分点。其中，20.3%的居民\n预期下季物价将“上升”，60.1%的居民预期\n“基本不变”，9.0%的居民预期“下降”，10.6%\n的居民“看不准”。\n对下季房价，8.9%的居民预期“上涨”，\n56.8%的居民预期“基本不变”，21.7%的居民\n预期“下降”，12.7%的居民“看不准”。\n数据来源：中国人民银行调查统计司\n四、消费、储蓄和投资意愿\n图4：居民消费、储蓄、投资意愿\n倾向于“更多消费”的居民占 23.3%，\n比上季低0.5个百分点；倾向于“更多储蓄”\n的居民占 63.8%，比上季高 1.5 个百分点；\n倾向于“更多投资”的居民占 12.9%，比上\n季低 1.1 个百分点。居民偏爱的前五位投资\n方式依次为：“银行非保本理财”“基金信托\n产品”“股票”“债券”和“非消费型保险”1，\n选择这五种投资方式的居民占比分别为\n数据来源：中国人民银行调查统计司\n34.8%、24.7%、16.3%、15.3%和9.8%。\n问及未来三个月准备增加支出的项目时，居民选择的前五位依次为：旅游（32.1%）、\n教育（31.9%）、医疗保健 (29.3%)、社交文化和娱乐(24.0%)、大额商品(21.1%)。\n1 包括年金险、万能险、分红险、带返还的重疾险等。\nWWW.PBC.GOV.CN 2\n\n附件：城镇储户问卷调查指数表\n单位：%\n物价预期指数 收入感受指数 收入信心指数就业感受指数就业预期指数\nPrice Income Income Employment Employment\nExpectationIndex SentimentIndex ConfidenceIndex SentimentIndex ExpectationIndex\n2022.Q2 60.4 44.5 45.7 35.6 44.5\n2022.Q3 61.0 47.0 46.5 35.4 45.3\n2022.Q4 62.8 43.8 44.4 33.1 43.0\n2023.Q1 58.6 50.7 49.9 39.9 52.3\n2023.Q2 57.7 49.7 48.5 37.6 48.7\n2023.Q3 59.1 47.4 47.4 35.3 46.1\n2023.Q4 59.2 47.1 47.0 34.1 45.1\n2024.Q1 56.1 48.0 47.0 35.1 45.2\n2024.Q2 58.1 46.6 45.6 33.8 43.4\n2024.Q3 60.9 45.7 45.2 30.2 41.3\n2024.Q4 59.8 46.0 45.1 30.0 41.5\n2025.Q1 57.1 46.3 45.6 30.3 43.0\n2025.Q2 56.4 45.0 45.0 28.5 41.7\n数据来源：中国人民银行调查统计司。\n注：本表数值保留一位小数，与同期或与上季相减后的数据与报告有出入的，主要是由于四舍五\n入引起的。\nWWW.PBC.GOV.CN 3\n\n编制说明：\n城镇储户问卷调查是中国人民银行 1999 年起建立的一项季度调查制度。每季在全国\n50个（大、中、小）调查城市、400 个银行网点各随机抽取50名储户，全国共20000名储\n户作为调查对象。调查内容包括储户对经济运行的总体判断、储蓄及负债情况、消费情况、\n储户基本情况等四个方面。城镇储户问卷调查报告中的指数采用扩散指数法进行计算，即\nc q\n计算各选项占比 i，并分别赋予各选项不同的权重 i（赋予“好/增长”选项权重为1，赋\nc\n予“一般/不变”选项权重为 0.5，赋予“差/下降”选项权重为 0），将各选项的占比 i 乘\nq\n以相应的权重 i，再相加计算出最终的指数。所有指数取值范围在 0～100%之间。指数在\n50%以上，反映该项指标处于向好或扩张状态；低于50%，反映该项指标处于变差或收缩状\n态。\n主要指数计算方法简单介绍如下：\n1.物价预期指数：反映居民对下季物价判断的扩散指数。该指数的计算方法是，先扣\n除选择“看不准”的居民数，然后分别计算认为下季物价“上升”与“基本不变”的居民\n占比，再分别赋予权重1和0.5后求和得出。\n2.收入感受指数：反映居民对当期收入的扩散指数。该指数的计算方法是，先分别计\n算认为本季收入“增加”与“基本不变”的居民占比，再分别赋予权重 1 和 0.5后求和得\n出。\n3.收入信心指数：反映居民对未来收入信心的扩散指数。该指数的计算方法是，先扣\n除选择“难以预计”的居民数，然后分别计算认为下季收入“增加”与“基本不变”的居\n民占比，再分别赋予权重1和0.5后求和得出。\n4.就业感受指数：反映居民对当前就业情况感受的扩散指数。该指数的计算方法是，\n先扣除选择“不清楚”的居民数，然后分别计算认为本季就业“形势较好，就业容易”与\n“一般”的居民占比，再分别赋予权重1和0.5后求和得出。\n5.就业预期指数：反映居民对未来就业预期的扩散指数。该指数的计算方法是，先扣\n除选择“看不准”的居民数，然后分别计算预计下季就业“好”与“基本不变”的居民占\n比，再分别赋予权重1和0.5后求和得出。\nWWW.PBC.GOV.CN 4"
+}

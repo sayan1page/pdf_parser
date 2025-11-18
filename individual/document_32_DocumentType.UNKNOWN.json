@@ -1,0 +1,260 @@
+{
+  "doc_type": "unknown",
+  "source_url": "https://storage.googleapis.com/bilby-scraper-pdfs-prod/China%2Fbank%2FPeopleBankOfChina2%2Fhttp%253A%252F%252Fwww.pbc.gov.cn%252Fdiaochatongjisi%252F116219%252F116225%252F5796562%252F2025073115275053565.pdf",
+  "extraction_timestamp": "2025-10-11T03:17:29.516393",
+  "metadata": {
+    "exchange": null,
+    "language": "zh-CN",
+    "report_date": null,
+    "extraction_method": "generic"
+  },
+  "content": {
+    "text_length": 974,
+    "table_count": 1,
+    "has_text": true,
+    "has_tables": true,
+    "ai_extracted_data": {
+      "date": "2025-6-30",
+      "regions": [
+        {
+          "name": "全国",
+          "institutions": 4974,
+          "employees": 41947,
+          "paid_in_capital": 6850.15,
+          "loan_balance": 7361.47
+        },
+        {
+          "name": "北京市",
+          "institutions": 107,
+          "employees": 709,
+          "paid_in_capital": 135.0,
+          "loan_balance": 122.05
+        },
+        {
+          "name": "天津市",
+          "institutions": 41,
+          "employees": 368,
+          "paid_in_capital": 60.19,
+          "loan_balance": 64.34
+        },
+        {
+          "name": "河北省",
+          "institutions": 270,
+          "employees": 1950,
+          "paid_in_capital": 175.01,
+          "loan_balance": 177.54
+        },
+        {
+          "name": "山西省",
+          "institutions": 143,
+          "employees": 1084,
+          "paid_in_capital": 96.27,
+          "loan_balance": 83.06
+        },
+        {
+          "name": "内蒙古自治区",
+          "institutions": 56,
+          "employees": 425,
+          "paid_in_capital": 69.92,
+          "loan_balance": 62.44
+        },
+        {
+          "name": "辽宁省",
+          "institutions": 250,
+          "employees": 1710,
+          "paid_in_capital": 189.06,
+          "loan_balance": 185.49
+        },
+        {
+          "name": "吉林省",
+          "institutions": 119,
+          "employees": 845,
+          "paid_in_capital": 63.78,
+          "loan_balance": 55.31
+        },
+        {
+          "name": "黑龙江省",
+          "institutions": 167,
+          "employees": 974,
+          "paid_in_capital": 207.14,
+          "loan_balance": 203.9
+        },
+        {
+          "name": "上海市",
+          "institutions": 98,
+          "employees": 849,
+          "paid_in_capital": 162.4,
+          "loan_balance": 168.97
+        },
+        {
+          "name": "江苏省",
+          "institutions": 549,
+          "employees": 4230,
+          "paid_in_capital": 638.82,
+          "loan_balance": 677.78
+        },
+        {
+          "name": "浙江省",
+          "institutions": 245,
+          "employees": 2136,
+          "paid_in_capital": 424.2,
+          "loan_balance": 442.34
+        },
+        {
+          "name": "安徽省",
+          "institutions": 224,
+          "employees": 1894,
+          "paid_in_capital": 277.86,
+          "loan_balance": 421.44
+        },
+        {
+          "name": "福建省",
+          "institutions": 111,
+          "employees": 1070,
+          "paid_in_capital": 292.01,
+          "loan_balance": 361.11
+        },
+        {
+          "name": "江西省",
+          "institutions": 81,
+          "employees": 709,
+          "paid_in_capital": 108.38,
+          "loan_balance": 92.95
+        },
+        {
+          "name": "山东省",
+          "institutions": 213,
+          "employees": 1829,
+          "paid_in_capital": 324.42,
+          "loan_balance": 385.22
+        },
+        {
+          "name": "河南省",
+          "institutions": 158,
+          "employees": 1411,
+          "paid_in_capital": 183.34,
+          "loan_balance": 184.98
+        },
+        {
+          "name": "湖北省",
+          "institutions": 161,
+          "employees": 1016,
+          "paid_in_capital": 193.6,
+          "loan_balance": 177.78
+        },
+        {
+          "name": "湖南省",
+          "institutions": 66,
+          "employees": 444,
+          "paid_in_capital": 49.0,
+          "loan_balance": 50.28
+        },
+        {
+          "name": "广东省",
+          "institutions": 410,
+          "employees": 4938,
+          "paid_in_capital": 1051.12,
+          "loan_balance": 1175.18
+        },
+        {
+          "name": "广西壮族自治区",
+          "institutions": 264,
+          "employees": 1973,
+          "paid_in_capital": 171.44,
+          "loan_balance": 192.39
+        },
+        {
+          "name": "海南省",
+          "institutions": 55,
+          "employees": 396,
+          "paid_in_capital": 74.72,
+          "loan_balance": 72.46
+        },
+        {
+          "name": "重庆市",
+          "institutions": 217,
+          "employees": 2584,
+          "paid_in_capital": 1002.49,
+          "loan_balance": 1079.24
+        },
+        {
+          "name": "四川省",
+          "institutions": 141,
+          "employees": 2596,
+          "paid_in_capital": 325.91,
+          "loan_balance": 393.73
+        },
+        {
+          "name": "贵州省",
+          "institutions": 62,
+          "employees": 425,
+          "paid_in_capital": 24.46,
+          "loan_balance": 19.89
+        },
+        {
+          "name": "云南省",
+          "institutions": 126,
+          "employees": 800,
+          "paid_in_capital": 69.88,
+          "loan_balance": 67.77
+        },
+        {
+          "name": "西藏自治区",
+          "institutions": 19,
+          "employees": 108,
+          "paid_in_capital": 19.91,
+          "loan_balance": 11.4
+        },
+        {
+          "name": "陕西省",
+          "institutions": 244,
+          "employees": 1855,
+          "paid_in_capital": 226.73,
+          "loan_balance": 215.46
+        },
+        {
+          "name": "甘肃省",
+          "institutions": 186,
+          "employees": 1268,
+          "paid_in_capital": 111.47,
+          "loan_balance": 100.13
+        },
+        {
+          "name": "青海省",
+          "institutions": 45,
+          "employees": 295,
+          "paid_in_capital": 27.46,
+          "loan_balance": 30.87
+        },
+        {
+          "name": "宁夏回族自治区",
+          "institutions": 51,
+          "employees": 553,
+          "paid_in_capital": 22.97,
+          "loan_balance": 19.37
+        },
+        {
+          "name": "新疆维吾尔自治区",
+          "institutions": 95,
+          "employees": 503,
+          "paid_in_capital": 71.21,
+          "loan_balance": 66.6
+        }
+      ]
+    },
+    "tables": [
+      {
+        "rows": 2,
+        "cols": 3
+      }
+    ]
+  },
+  "data_quality": {
+    "completeness_score": 0.28,
+    "validation_warnings": [
+      "Document type could not be determined"
+    ],
+    "extraction_confidence": 0.7
+  },
+  "raw_text": "附表：\n小额贷款公司分地区情况统计表\n2025-6-30\n机构数量 从业人员数 实收资本 贷款余额\n地区名称\n（家） （人） （亿元） （亿元）\n全国 4974 41947 6850.15 7361.47\n北京市 107 709 135.00 122.05\n天津市 41 368 60.19 64.34\n河北省 270 1950 175.01 177.54\n山西省 143 1084 96.27 83.06\n内蒙古自治区 56 425 69.92 62.44\n辽宁省 250 1710 189.06 185.49\n吉林省 119 845 63.78 55.31\n黑龙江省 167 974 207.14 203.90\n上海市 98 849 162.40 168.97\n江苏省 549 4230 638.82 677.78\n浙江省 245 2136 424.20 442.34\n安徽省 224 1894 277.86 421.44\n福建省 111 1070 292.01 361.11\n江西省 81 709 108.38 92.95\n山东省 213 1829 324.42 385.22\n河南省 158 1411 183.34 184.98\n湖北省 161 1016 193.60 177.78\n湖南省 66 444 49.00 50.28\n广东省 410 4938 1051.12 1175.18\n广西壮族自治区 264 1973 171.44 192.39\n海南省 55 396 74.72 72.46\n重庆市 217 2584 1002.49 1079.24\n四川省 141 2596 325.91 393.73\n贵州省 62 425 24.46 19.89\n云南省 126 800 69.88 67.77\n西藏自治区 19 108 19.91 11.40\n陕西省 244 1855 226.73 215.46\n甘肃省 186 1268 111.47 100.13\n青海省 45 295 27.46 30.87\n宁夏回族自治区 51 553 22.97 19.37\n新疆维吾尔自治区 95 503 71.21 66.60\n注：由于批准设立与正式营业并具备报数条件之间存在时滞，统计口径小额贷款公司数量与各\n地公布的小额贷款公司批准设立数量有差别。"
+}

@@ -1,0 +1,13 @@
+{
+  "total_documents": 100,
+  "successful": 61,
+  "failed": 39,
+  "by_type": {
+    "unknown": 61
+  },
+  "start_time": "2025-10-11T08:35:05.087406",
+  "end_time": "2025-10-11T08:58:42.135413",
+  "duration_seconds": 1417.048007,
+  "average_time_per_document": 14.170480070000002,
+  "success_rate": 0.61
+}
